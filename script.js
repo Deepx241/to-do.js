@@ -22,7 +22,7 @@ function addTask() {
     const taskText = taskInput.value.trim();
 
     if (taskText === "") {
-        alert("Please enter a task!");
+        alert("Please enter any task!");
         return;
     }
 
