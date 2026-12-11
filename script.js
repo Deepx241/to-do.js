@@ -1,5 +1,5 @@
 
-// Select HTML elements
+// Select HTML elements for accesing in js
 const taskInput = document.querySelector("#task-input");
 const addBtn = document.querySelector("#add-btn");
 const taskList = document.querySelector("#task-list");
